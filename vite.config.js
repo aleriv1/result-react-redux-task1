@@ -8,6 +8,7 @@ export default defineConfig({
     react(),
     babel({ presets: [reactCompilerPreset()] })
   ],
+  base: "/result-react-redux-task1/",
   server: {
     open: true,
   },
