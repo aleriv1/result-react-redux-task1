@@ -1,1 +1,1 @@
-https://github.com/aleriv1/result-react-redux-task1
+https://aleriv1.github.io/result-react-redux-task1/
